@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Basics of Web Development</title>
+<style>
+  :root {
+    --ink: #0f3d3e;
+    --accent: #ff8c42;
+    --bg: #fdf6ec;
+    --card: #ffffff;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+
+  header {
+    text-align: center;
+    padding: 50px 20px 30px;
+  }
+
+  header h1 {
+    font-size: 2.4rem;
+    margin: 0;
+    letter-spacing: 1px;
+  }
+
+  header p {
+    color: #5a6b6b;
+    margin-top: 8px;
+  }
+
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    border-left: 6px solid var(--accent);
+  }
+
+  .card h2 {
+    margin-top: 0;
+    color: var(--accent);
+  }
+
+  a.link {
+    color: var(--ink);
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  a.link:hover {
+    color: var(--accent);
+  }
+
+  .photo {
+    width: 100%;
+    max-width: 260px;
+    border-radius: 12px;
+    display: block;
+    margin: 14px auto 0;
+  }
+
+  button#alertBtn {
+    background: var(--ink);
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto 0;
+    transition: transform 0.15s ease, background 0.2s ease;
+  }
+
+  button#alertBtn:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  footer {
+    text-align: center;
+    padding: 30px 10px;
+    color: #7a8a8a;
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>🌱 Basics of Web Development</h1>
+    <p>A tiny page that uses HTML, CSS, and JavaScript together</p>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>1. HTML — Structure</h2>
+      <p>This paragraph, the heading above, and the image below are all built with plain HTML elements.</p>
+      <img class="photo" src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=400" alt="Laptop with code on screen">
+      <p>Here's a link to learn more: <a class="link" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Guide</a></p>
+    </section>
+
+    <section class="card">
+      <h2>2. CSS — Style</h2>
+      <p>Colors, spacing, rounded corners, and the soft shadow around each card are all done with CSS — no extra HTML needed to achieve the look.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. JavaScript — Interactivity</h2>
+      <p>Click the button below — JavaScript listens for the click and shows an alert.</p>
+      <button id="alertBtn">Click Me</button>
+    </section>
+
+  </main>
+
+  <footer>Built to demonstrate HTML + CSS + JS basics 🚀</footer>
+
+  <script>
+    document.getElementById('alertBtn').addEventListener('click', function() {
+      alert('🎉 You just triggered JavaScript interactivity!');
+    });
+  </script>
+
+</body>
+</html>
